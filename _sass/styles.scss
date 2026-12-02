@@ -1,2 +1,11 @@
 // Import Core Clean Blog SCSS
 @import "../assets/vendor/startbootstrap-clean-blog/scss/styles.scss";
+
+// Language switcher (EN | UA) in the navbar
+#mainNav .navbar-nav > li.nav-item.lang-switch {
+  display: flex;
+  align-items: center;
+  > a { padding-left: 8px; padding-right: 8px; }
+  > a.active { opacity: .5; pointer-events: none; }
+  @media (min-width: 992px) { margin-left: 12px; }
+}

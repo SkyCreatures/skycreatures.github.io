@@ -15,6 +15,19 @@ linkedin_username:
 # Google Analytics measurement ID, e.g. G-XXXXXXXXXX (leave empty to disable)
 google_analytics:
 
+# Languages: the first one is the default and lives at the site root.
+languages:          [en, uk]
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: en
+  - scope:
+      path: "uk"
+    values:
+      lang: uk
+
 # Build settings
 markdown:           kramdown
 plugins:

@@ -1,21 +1,35 @@
 <!-- Navigation -->
+{% assign t = site.data.i18n[page.lang] | default: site.data.i18n.en %}
 <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
   <div class="container">
-    <a class="navbar-brand" href="{{"/" | relative_url }}">{{ site.title | escape }}</a>
+    <a class="navbar-brand" href="{{ t.home | relative_url }}">{{ site.title | escape }}</a>
     <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-      Menu
+      {{ t.menu }}
       <i class="fa fa-bars"></i>
     </button>
     <div class="collapse navbar-collapse" id="navbarResponsive">
       <ul class="navbar-nav ml-auto">
         <li class="nav-item">
-          <a class="nav-link" href="{{"/#ariadne" | relative_url }}">Ariadne</a>
+          <a class="nav-link" href="{{ t.home | append: '#ariadne' | relative_url }}">{{ t.nav_ariadne }}</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="{{"/#applications" | relative_url }}">Applications</a>
+          <a class="nav-link" href="{{ t.home | append: '#applications' | relative_url }}">{{ t.nav_applications }}</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="{{"/contact/" | relative_url }}">Contact us</a>
+          <a class="nav-link" href="{{ t.home | append: 'contact/' | relative_url }}">{{ t.nav_contact }}</a>
+        </li>
+        <!-- Language switcher: links to the same page in the other language -->
+        <li class="nav-item lang-switch">
+          {% for lang in site.languages %}
+            {% assign l = site.data.i18n[lang] %}
+            {% assign target = site.pages | where: "ref", page.ref | where: "lang", lang | first %}
+            {% if target %}{% assign target_url = target.url %}{% else %}{% assign target_url = l.home %}{% endif %}
+            {% if lang == page.lang %}
+            <a class="nav-link active" href="{{ page.url | relative_url }}" aria-current="page" lang="{{ lang }}" title="{{ l.name }}">{{ l.short }}</a>
+            {% else %}
+            <a class="nav-link" href="{{ target_url | relative_url }}" hreflang="{{ lang }}" lang="{{ lang }}" title="{{ l.name }}">{{ l.short }}</a>
+            {% endif %}
+          {% endfor %}
         </li>
       </ul>
     </div>

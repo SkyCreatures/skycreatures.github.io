@@ -1,0 +1,25 @@
+# Interface text for each language. Page content lives in the pages themselves:
+# English at the site root, Ukrainian under /uk/.
+en:
+  name: English
+  short: EN
+  locale: en_US
+  home: /
+  description: Optical navigation. Navigation without GNSS.
+  nav_ariadne: Ariadne
+  nav_applications: Applications
+  nav_contact: Contact us
+  menu: Menu
+  copyright: Copyright
+
+uk:
+  name: Українська
+  short: UA
+  locale: uk_UA
+  home: /uk/
+  description: Оптична навігація. Навігація без GNSS.
+  nav_ariadne: Ariadne
+  nav_applications: Застосування
+  nav_contact: Контакти
+  menu: Меню
+  copyright: Усі права захищено
