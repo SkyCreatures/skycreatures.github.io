@@ -6,7 +6,7 @@ en:
   locale: en_US
   home: /
   description: Optical navigation. Navigation without GNSS.
-  nav_ariadne: Ariadne
+  nav_ariadne: Ariadne project
   nav_applications: Applications
   nav_contact: Contact us
   menu: Menu
@@ -18,7 +18,7 @@ uk:
   locale: uk_UA
   home: /uk/
   description: Оптична навігація. Навігація без GNSS.
-  nav_ariadne: Ariadne
+  nav_ariadne: Проєкт Ariadne
   nav_applications: Застосування
   nav_contact: Контакти
   menu: Меню
