@@ -1,146 +1,32 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SkyCreatures — Optical Navigation Without GNSS</title>
-  <meta name="description" content="SkyCreatures builds optical navigation systems for drones and unmanned ground vehicles that work without GNSS.">
-  <meta property="og:title" content="SkyCreatures — Optical Navigation Without GNSS">
-  <meta property="og:description" content="Ariadne v.1.0 stereo camera module for navigation when satellite signals are jammed, spoofed or unavailable.">
-  <meta property="og:image" content="img/ariadne-v1.jpg">
-  <style>
-    :root {
-      --bg: #f4f4f2;
-      --surface: #ffffff;
-      --ink: #16181b;
-      --muted: #5b6068;
-      --line: #dcdcd8;
-      --accent: #2f6fdf;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #111316;
-        --surface: #1a1d21;
-        --ink: #ecedef;
-        --muted: #9aa0a8;
-        --line: #2a2e34;
-        --accent: #6ea0ff;
-      }
-    }
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+---
+layout: home
+background: '/img/bg-index.jpg'
+---
 
-    header { border-bottom: 1px solid var(--line); }
-    header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-    .logo { font-weight: 700; letter-spacing: .02em; font-size: 19px; color: var(--ink); text-decoration: none; }
-    .logo span { color: var(--accent); }
-    nav a { color: var(--muted); text-decoration: none; margin-left: 24px; font-size: 15px; }
-    nav a:hover { color: var(--ink); }
+<p class="lead mt-2">SkyCreatures builds optical navigation systems for drones and unmanned ground vehicles. Our systems determine position and motion from what the cameras see, so the vehicle keeps navigating when satellite signals are jammed, spoofed or simply unavailable.</p>
 
-    .hero { padding: 88px 0 56px; }
-    .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: 13px; color: var(--accent); font-weight: 600; margin: 0 0 16px; }
-    h1 { font-size: clamp(34px, 5.5vw, 56px); line-height: 1.1; margin: 0 0 20px; letter-spacing: -.02em; max-width: 16ch; }
-    .lead { font-size: 20px; color: var(--muted); max-width: 60ch; margin: 0; }
+<h2 class="section-heading" id="ariadne">Ariadne v.1.0</h2>
 
-    .product { padding: 24px 0 72px; }
-    .product figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
-    .product img { display: block; width: 100%; height: auto; }
-    .product figcaption { padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between; border-top: 1px solid var(--line); }
-    .product figcaption strong { font-size: 20px; }
-    .product figcaption span { color: var(--muted); font-size: 15px; }
+<p>A stereo camera module for optical navigation.</p>
 
-    section h2 { font-size: 28px; letter-spacing: -.01em; margin: 0 0 12px; }
-    section > .wrap > p { color: var(--muted); max-width: 64ch; }
+<figure class="figure my-4">
+  <img class="img-fluid rounded" src="{{ "/img/ariadne-v1.jpg" | relative_url }}" width="1536" height="1024" alt="Ariadne v.1.0 stereo camera module: front three-quarter view, front view, side view, and mounted under a drone">
+  <figcaption class="figure-caption text-center mt-2">Ariadne v.1.0 stereo camera module</figcaption>
+</figure>
 
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 32px; }
-    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
-    .card h3 { margin: 0 0 8px; font-size: 18px; }
-    .card p { margin: 0; color: var(--muted); font-size: 16px; }
+<h2 class="section-heading">Why optical navigation</h2>
 
-    .block { padding: 56px 0; border-top: 1px solid var(--line); }
+<p>GNSS signals are weak and easy to disrupt. Electronic warfare, urban canyons, forests, tunnels and indoor spaces all take satellite positioning away exactly when it is needed most. Ariadne uses a calibrated stereo camera pair to measure depth and track the environment, giving the vehicle an independent source of position that does not rely on any external signal.</p>
 
-    footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="wrap">
-      <a class="logo" href="./">Sky<span>Creatures</span></a>
-      <nav>
-        <a href="#ariadne">Ariadne</a>
-        <a href="#applications">Applications</a>
-      </nav>
-    </div>
-  </header>
+<ul>
+  <li><strong>Independent of satellites.</strong> Position and motion come from onboard vision, not from GNSS, so jamming and spoofing do not affect it.</li>
+  <li><strong>Stereo depth.</strong> Two synchronized cameras measure distance to the scene directly.</li>
+  <li><strong>Built for the field.</strong> A compact, rugged housing with a standard mount for airframes and ground platforms.</li>
+</ul>
 
-  <main>
-    <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow">Optical navigation</p>
-        <h1>Navigation without GNSS</h1>
-        <p class="lead">SkyCreatures builds optical navigation systems for drones and unmanned ground vehicles. Our systems determine position and motion from what the cameras see, so the vehicle keeps navigating when satellite signals are jammed, spoofed or simply unavailable.</p>
-      </div>
-    </section>
+<h2 class="section-heading" id="applications">Applications</h2>
 
-    <section class="product" id="ariadne">
-      <div class="wrap">
-        <figure>
-          <img src="img/ariadne-v1.jpg" width="1536" height="1024" alt="Ariadne v.1.0 stereo camera module: front three-quarter view, front view, side view, and mounted under a drone">
-          <figcaption>
-            <strong>Ariadne v.1.0</strong>
-            <span>Stereo camera module for optical navigation</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="block">
-      <div class="wrap">
-        <h2>Why optical navigation</h2>
-        <p>GNSS signals are weak and easy to disrupt. Electronic warfare, urban canyons, forests, tunnels and indoor spaces all take satellite positioning away exactly when it is needed most. Ariadne uses a calibrated stereo camera pair to measure depth and track the environment, giving the vehicle an independent source of position that does not rely on any external signal.</p>
-        <div class="grid">
-          <div class="card">
-            <h3>Independent of satellites</h3>
-            <p>Position and motion come from onboard vision, not from GNSS, so jamming and spoofing do not affect it.</p>
-          </div>
-          <div class="card">
-            <h3>Stereo depth</h3>
-            <p>Two synchronized cameras measure distance to the scene directly, without relying on assumptions about its scale.</p>
-          </div>
-          <div class="card">
-            <h3>Built for the field</h3>
-            <p>A compact, rugged housing with a standard mount for installation on airframes and ground platforms.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="block" id="applications">
-      <div class="wrap">
-        <h2>Applications</h2>
-        <div class="grid">
-          <div class="card">
-            <h3>Drones</h3>
-            <p>Stable flight, position hold and return to home in areas where GNSS is denied or degraded.</p>
-          </div>
-          <div class="card">
-            <h3>Unmanned ground vehicles</h3>
-            <p>Reliable localization for ground robotic systems moving through terrain, buildings and cover.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">© 2026 SkyCreatures</div>
-  </footer>
-</body>
-</html>
+<ul class="mb-5">
+  <li><strong>Drones.</strong> Stable flight, position hold and return to home where GNSS is denied or degraded.</li>
+  <li><strong>Unmanned ground vehicles.</strong> Reliable localization for ground robotic systems moving through terrain, buildings and cover.</li>
+</ul>

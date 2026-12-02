@@ -1,0 +1,28 @@
+title:              SkyCreatures
+email:
+description:        Optical navigation. Navigation without GNSS.
+author:             SkyCreatures
+baseurl:            ""
+url:                "https://skycreatures.com"
+
+# Social profiles (leave empty to hide the icon in the footer)
+twitter_username:
+github_username:
+facebook_username:
+instagram_username:
+linkedin_username:
+
+# Google Analytics measurement ID, e.g. G-XXXXXXXXXX (leave empty to disable)
+google_analytics:
+
+# Build settings
+markdown:           kramdown
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - CNAME
